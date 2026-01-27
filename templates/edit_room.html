@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Modifier la Salle{% endblock %}
+
+{% block content %}
+<h2>Modifier la Salle</h2>
+
+<form method="POST">
+    <label for="name">Nom :</label>
+    <input type="text" id="name" name="name" value="{{ room.name }}" required><br><br>
+
+    <label for="capacity">Capacité :</label>
+    <input type="number" id="capacity" name="capacity" value="{{ room.capacity }}" required><br><br>
+
+    <button type="submit">Enregistrer</button>
+    <a href="{{ url_for('room.rooms_page') }}">Annuler</a>
+</form>
+{% endblock %}
